@@ -1,6 +1,6 @@
 Name:          libmx
 Version:       1.4.7
-Release:       9%{?dist}
+Release:       10%{?dist}
 Summary:       A clutter widget toolkit
 
 Group:         System Environment/Libraries
@@ -89,6 +89,10 @@ find %{buildroot} -name '*.la' -exec rm -f {} ';'
 %{_datadir}/gtk-doc/html/mx-gtk
 
 %changelog
+* Fri May 22 2015 Matthias Clasen <mclasen@redhat.com> - 1.4.7-10
+- Rebuild against new cogl
+Resolves: #1223905
+
 * Fri Jan 24 2014 Daniel Mach <dmach@redhat.com> - 1.4.7-9
 - Mass rebuild 2014-01-24
 
